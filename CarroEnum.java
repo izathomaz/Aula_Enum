@@ -1,0 +1,6 @@
+package aula_enum;
+
+public enum CarroEnum {
+
+	AUDI, BMW, BYD, CHEVROLET, FERRARI, HYUNDAI, MERCEDES_BENS, PORSCHE, TOYOTA, VOLKSWAGEM
+}
